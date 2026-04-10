@@ -1,36 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SkillsJourney – Interactive Learning Platform
 
-## Getting Started
+This project is built based on the provided Figma design. The design included two main parts, so the implementation is divided into two separate sections in the project: Task 1 and Task 2.
 
-First, run the development server:
+---
+
+## Project Structure
+
+### Task 1
+
+* Route: `/task1`
+* This section focuses on the feature UI.
+* It includes interactive cards and animations.
+* Cards change content on hover and show different slides.
+* Layout is responsive and follows the Figma design.
+
+---
+
+### Task 2 (Dashboard)
+
+* Route: `/dashboard`
+* In the Figma, this is referred to as Task 2.
+* In this project, Task 2 is implemented as the Dashboard.
+* This includes the main user interface with navigation and layout.
+* It supports both mobile and desktop views.
+
+---
+
+## Important Note
+
+Even though the Figma mentions Task 1 and Task 2:
+
+* Task 1 is implemented as a separate page (`/task1`)
+* Task 2 is implemented as the Dashboard (`/dashboard`)
+
+So whenever referring to Task 2, it means the Dashboard in this project.
+
+---
+
+## Technologies Used
+
+* Next.js (App Router)
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+
+---
+
+## Installation and Setup
+
+1. Clone the repository
+
+```bash
+git clone <your-repo-url>
+cd <project-folder>
+```
+
+2. Install dependencies
+
+```bash
+npm install
+```
+
+3. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open in browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Routes
 
-To learn more about Next.js, take a look at the following resources:
+* `/` → Home page
+* `/task1` → Task 1 (Feature section)
+* `/dashboard` → Task 2 (Dashboard)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Summary
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The project follows the Figma structure but is organized into separate routes for better clarity and implementation. Task 2 is represented as the Dashboard in the application.
